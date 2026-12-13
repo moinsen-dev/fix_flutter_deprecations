@@ -1,0 +1,42 @@
+{
+  "decision" : {
+    "decided_at" : "2026-11-10T16:42:35Z",
+    "reason" : "Strong idea (Impact 80) · quiet for 64 days · 65% done",
+    "retired_before" : false,
+    "review_at" : "2027-02-08T16:42:35Z",
+    "source" : "rule",
+    "verdict" : "park"
+  },
+  "git" : {
+    "github_url" : "https:\/\/github.com\/moinsen-dev\/fix_flutter_deprecations",
+    "has_uncommitted_changes" : false,
+    "is_repo" : true
+  },
+  "project_path" : "\/Users\/udi\/work\/moinsen\/opensource\/fix_flutter_deprecations",
+  "pumuckl_version" : 1,
+  "report" : {
+    "accent" : "#7C4DFF",
+    "ai_note" : "Dieses Tool hat eine solide Basis und löst ein echtes Schmerzthema der Flutter-Community – mit jeder neuen SDK-Version wird es wertvoller!",
+    "ai_suggestion" : "Füge 2-3 neue Deprecation-Regeln für die aktuellen Flutter-Versionen hinzu, veröffentliche v0.3.0 und promote das Tool in der Flutter-Community.",
+    "effort_to_complete" : 75,
+    "impact" : 80,
+    "overall_gem_score" : 72,
+    "progress" : 65,
+    "re_entry_action" : "Neue Deprecation-Regeln hinzufügen und v0.3.0 releasen",
+    "re_entry_effort" : "~3h",
+    "re_entry_why" : "Die Architektur ist erweiterbar und das Tool bleibt mit jeder Flutter-Version relevanter.",
+    "recency" : 55,
+    "resumption_ease" : 85,
+    "vision" : "Ein CLI-Tool, das Flutter-Entwicklern die manuelle Migration veralteter APIs abnimmt und den Upgrade-Schmerz drastisch reduziert."
+  },
+  "retired" : true,
+  "scoring" : {
+    "ai_note" : "Dieses Tool hat eine solide Basis und löst ein echtes Schmerzthema der Flutter-Community – mit jeder neuen SDK-Version wird es wertvoller!",
+    "ai_suggestion" : "Füge 2-3 neue Deprecation-Regeln für die aktuellen Flutter-Versionen hinzu, veröffentliche v0.3.0 und promote das Tool in der Flutter-Community.",
+    "effort_to_complete" : 75,
+    "impact" : 80,
+    "overall_gem_score" : 72,
+    "progress" : 65,
+    "recency" : 55
+  }
+}
